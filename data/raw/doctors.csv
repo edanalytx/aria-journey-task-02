@@ -1,0 +1,14 @@
+doctor_id,doctor_name,department
+D01,Dr. K. Tripathy,General Medicine
+D02,Dr. M. Mahapatra,General Medicine
+D03,Dr. K. Acharya,General Medicine
+D04,Dr. K. Patnaik,Paediatrics
+D05,Dr. A. Jena,Paediatrics
+D06,Dr. M. Rout,Orthopaedics
+D07,Dr. B. Pradhan,ENT
+D08,Dr. P. Mohanty,Eye
+D09,Dr. K. Das,Eye
+D10,Dr. B. Swain,Gynaecology
+D11,Dr. P. Senapati,Gynaecology
+D12,Dr. S. Sahoo,Dermatology
+D13,Dr. R. Dash,Dental
