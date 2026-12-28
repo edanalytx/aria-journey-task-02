@@ -1,0 +1,9 @@
+department,visits,median_wait_min,p90_wait_min,median_consult_min,not_seen
+Dental,306,7.0,27.0,10.0,0
+Dermatology,461,6.0,23.0,6.0,0
+ENT,415,10.0,31.6,7.0,0
+Eye,673,5.0,12.0,6.0,0
+General Medicine,1793,10.0,31.0,6.0,0
+Gynaecology,598,6.0,21.0,9.0,0
+Orthopaedics,1003,86.0,169.0,8.0,25
+Paediatrics,867,6.0,27.0,7.0,0

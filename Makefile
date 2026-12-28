@@ -2,7 +2,7 @@
 # Add your own targets below (for example: describe, split, baseline, train, test-once).
 PY ?= $(shell [ -x .venv/bin/python ] && echo .venv/bin/python || ([ -x .venv/Scripts/python.exe ] && echo .venv/Scripts/python.exe) || echo python3)
 
-.PHONY: setup doctor data test
+.PHONY: setup doctor data test describe
 
 setup:            ## make a virtual environment and install the libraries
 	python3 -m venv .venv || python -m venv .venv
@@ -17,3 +17,6 @@ data:             ## join the two files and write the clean visit log
 
 test:             ## run every test, the same way GitHub Actions does
 	$(PY) .ttrp/run_tests.py
+
+describe:         ## build the waiting time reports from the clean visit log
+	$(PY) -m src.wait_report

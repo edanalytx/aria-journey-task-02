@@ -1,0 +1,9 @@
+visit_id,department,registered_at,wait_min,consult_min
+V1,ENT,08:10,10,5
+V2,ENT,08:40,20,5
+V3,ENT,09:05,30,7
+V4,ENT,09:30,40,9
+V5,ENT,10:00,100,9
+V6,Eye,11:00,5,4
+V7,Eye,12:00,15,6
+V8,Eye,13:10,70,8
