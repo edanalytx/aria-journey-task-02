@@ -20,3 +20,4 @@ test:             ## run every test, the same way GitHub Actions does
 
 describe:         ## build the waiting time reports from the clean visit log
 	$(PY) -m src.wait_report
+	$(PY) -m src.charts
